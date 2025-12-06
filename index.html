@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaveX WhatsApp Bots</title>
+
+    <meta name="theme-color" content="#6366f1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Xhypher Tech Bots">
+    <meta name="description" content="The Ultimate WhatsApp Bot Platform - Deploy powerful bot , Pretth-Md, and Xhypher-ultera with one click">
+
+    <link rel="icon" type="image/png" sizes="192x192" href="https://files.catbox.moe/xu88nf.jpg">
+    <link rel="icon" type="image/png" sizes="512x512" href="https://files.catbox.moe/xu88nf.jpg">
+    <link rel="apple-touch-icon" href="https://files.catbox.moe/xu88nf.jpg">
+
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body class="light-theme">
+    <div class="aurora-background">
+        <div class="aurora-layer aurora-layer-1"></div>
+        <div class="aurora-layer aurora-layer-2"></div>
+        <div class="aurora-layer aurora-layer-3"></div>
+    </div>
+
+    <div class="pwa-install-banner" id="pwa-banner" style="display: none;">
+        <div class="pwa-banner-content">
+            <div class="pwa-banner-icon">
+                <i class="fas fa-download"></i>
+            </div>
+            <div class="pwa-banner-text">
+                <h4>Install DaveX App</h4>
+                <p>Get the full experience with our PWA</p>
+            </div>
+            <div class="pwa-banner-actions">
+                <button class="pwa-install-btn" id="pwa-install">Install</button>
+                <button class="pwa-dismiss-btn" id="pwa-dismiss">×</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="theme-toggle" id="theme-toggle">
+        <div class="theme-toggle-track">
+            <div class="theme-toggle-thumb">
+                <i class="fas fa-sun sun-icon"></i>
+                <i class="fas fa-moon moon-icon"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="cypher-container">
+        <nav class="floating-nav">
+            <a href="#home" class="nav-item active" data-tooltip="Home">
+                <i class="fas fa-home"></i>
+            </a>
+            <a href="#features" class="nav-item" data-tooltip="Features">
+                <i class="fas fa-star"></i>
+            </a>
+            <a href="#deploy" class="nav-item" data-tooltip="Deploy">
+                <i class="fas fa-rocket"></i>
+            </a>
+            <a href="#install" class="nav-item" data-tooltip="Install">
+                <i class="fas fa-download"></i>
+            </a>
+        </nav>
+
+        <header class="hero-section" id="home">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-robot"></i>
+                    <span>Next-Gen Bot Platform</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="gradient-text">DAVE-X</span>
+                    <div class="floating-elements">
+                        <div class="floating-element floating-element-1"></div>
+                        <div class="floating-element floating-element-2"></div>
+                        <div class="floating-element floating-element-3"></div>
+                    </div>
+                </h1>
+
+                <p class="hero-subtitle">The Ultimate WhatsApp Bot Experience</p>
+                <p class="hero-description">Deploy powerful VENOM-XMD, DAVE-MD, and Dave-Ai bots with advanced features, multi-session support, and high reliability.</p>
+
+                <div class="hero-actions">
+                    <a href="#deploy" class="hero-btn primary-btn">
+                        <i class="fas fa-bolt"></i>
+                        <span>Quick Deploy</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                    <a href="#install" class="hero-btn secondary-btn">
+                        <i class="fas fa-code"></i>
+                        <span>Manual Install</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" id="hero-users">50K+</div>
+                        <div class="stat-label">Active Users</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">300+</div>
+                        <div class="stat-label">Features</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">99.9%</div>
+                        <div class="stat-label">Uptime</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-container">
+                    <img src="https://files.catbox.moe/fl4buk.jpg" alt="DaveX Bot Interface" class="hero-image">
+                    <div class="image-glow"></div>
+                </div>
+            </div>
+        </header>
+
+        <section class="quick-access-section" id="features">
+            <div class="section-header">
+                <h2 class="section-title">Quick Access Hub</h2>
+                <p class="section-subtitle">Everything you need to get started with DaveX WhatsApp Bots</p>
+            </div>
+
+            <div class="access-grid">
+                <div class="glass-card access-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <h3>Pair Code Servers</h3>
+                        <p>Generate session codes instantly</p>
+                    </div>
+                    <div class="server-grid">
+                        <a href="https://dave-sessions.onrender.com/pair/" target="_blank" class="server-btn">
+                            <span>Server 1</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://dave-sessions.onrender.com/pair/" target="_blank" class="server-btn">
+                            <span>Server 2</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card access-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-qrcode"></i>
+                        </div>
+                        <h3>QR Code Generator</h3>
+                        <p>Scan to connect instantly</p>
+                    </div>
+                    <div class="server-grid">
+                        <a href="https://dave-sessions.onrender.com/qr/" target="_blank" class="server-btn">
+                            <span>QR Server</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card access-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <h3>VENOM-XMD Download</h3>
+                        <p>Get the latest release</p>
+                    </div>
+                    <div class="server-grid">
+                        <a href="https://github.com/gifteddevsmd/VENOM-XMD/archive/refs/heads/main.zip" class="server-btn primary" target="_blank" rel="noopener noreferrer">
+                            <span>Latest Release</span>
+                            <i class="fas fa-download"></i>
+                        </a>
+                        <a href="https://github.com/gifteddevsmd/VENOM-XMD" target="_blank" class="server-btn">
+                            <span>GitHub Repo</span>
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card access-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>DAVE-MD Download</h3>
+                        <p>Multi-session bot platform</p>
+                    </div>
+                    <div class="server-grid">
+                        <a href="https://github.com/gifteddevsmd/DAVE-MD2/archive/refs/heads/main.zip" class="server-btn primary" target="_blank" rel="noopener noreferrer">
+                            <span>Source Code</span>
+                            <i class="fas fa-download"></i>
+                        </a>
+                        <a href="https://github.com/gifteddevsmd/DAVE-MD2" target="_blank" class="server-btn">
+                            <span>GitHub Repo</span>
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card access-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>Dave-Ai Download</h3>
+                        <p>AI-powered WhatsApp bot</p>
+                    </div>
+                    <div class="server-grid">
+                        <a href="https://github.com/gifteddevsmd/Dave-Ai/archive/refs/heads/main.zip" class="server-btn primary" target="_blank" rel="noopener noreferrer">
+                            <span>Source Code</span>
+                            <i class="fas fa-download"></i>
+                        </a>
+                        <a href="https://github.com/gifteddevsmd/Dave-Ai" target="_blank" class="server-btn">
+                            <span>GitHub Repo</span>
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-dashboard">
+            <div class="stats-grid">
+                <div class="glass-card stats-card">
+                    <div class="stats-header">
+                        <h3>VENOM-XMD Analytics</h3>
+                        <div class="stats-badge">Live</div>
+                    </div>
+                    <div class="stats-content">
+                        <div class="stat-row">
+                            <div class="stat-info">
+                                <i class="fas fa-star"></i>
+                                <span>GitHub Stars</span>
+                            </div>
+                            <div class="stat-value" id="venomxmd-stars">...</div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-info">
+                                <i class="fas fa-code-branch"></i>
+                                <span>Forks</span>
+                            </div>
+                            <div class="stat-value" id="venomxmd-forks">...</div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-info">
+                                <i class="fas fa-clock"></i>
+                                <span>Uptime</span>
+                            </div>
+                            <div class="stat-value">99.8%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card stats-card">
+                    <div class="stats-header">
+                        <h3>DAVE-MD Analytics</h3>
+                        <div class="stats-badge">Live</div>
+                    </div>
+                    <div class="stats-content">
+                        <div class="stat-row">
+                            <div class="stat-info">
+                                <i class="fas fa-star"></i>
+                                <span>GitHub Stars</span>
+                            </div>
+                            <div class="stat-value" id="davemd-stars">...</div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-info">
+                                <i class="fas fa-code-branch"></i>
+                                <span>Forks</span>
+                            </div>
+                            <div class="stat-value" id="davemd-forks">...</div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-info">
+                                <i class="fas fa-clock"></i>
+                                <span>Uptime</span>
+                            </div>
+                            <div class="stat-value">99.5%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card stats-card">
+                    <div class="stats-header">
+                        <h3>Dave-Ai Analytics</h3>
+                        <div class="stats-badge">Live</div>
+                    </div>
+                    <div class="stats-content">
+                        <div class="stat-row">
+                            <div class="stat-info">
+                                <i class="fas fa-star"></i>
+                                <span>GitHub Stars</span>
+                            </div>
+                            <div class="stat-value" id="daveai-stars">...</div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-info">
+                                <i class="fas fa-code-branch"></i>
+                                <span>Forks</span>
+                            </div>
+                            <div class="stat-value" id="daveai-forks">...</div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-info">
+                                <i class="fas fa-clock"></i>
+                                <span>Uptime</span>
+                            </div>
+                            <div class="stat-value">99.7%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="deploy-section" id="deploy">
+            <div class="section-header">
+                <h2 class="section-title">One-Click Deployment</h2>
+                <p class="section-subtitle">Deploy your bots instantly on your preferred platform</p>
+            </div>
+
+            <div class="deploy-group">
+                <h3 class="deploy-group-title">VENOM-XMD Deployment</h3>
+                <div class="deploy-grid">
+                    <div class="glass-card deploy-card heroku-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <img src="https://www.herokucdn.com/favicon.ico" alt="Heroku" width="40" height="40">
+                            </div>
+                            <div class="deploy-info">
+                                <h4>Heroku</h4>
+                                <p>Cloud platform deployment</p>
+                            </div>
+                        </div>
+                        <a href="https://dashboard.heroku.com/new?template=https://github.com/gifteddevsmd/VENOM-XMD" class="deploy-btn">
+                            <i class="fas fa-rocket"></i>
+                            <span>Deploy Now</span>
+                        </a>
+                    </div>
+
+                    <div class="glass-card deploy-card replit-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <img src="https://repl.it/favicon.ico" alt="Replit" width="40" height="40">
+                            </div>
+                            <div class="deploy-info">
+                                <h4>Replit</h4>
+                                <p>Online IDE deployment</p>
+                            </div>
+                        </div>
+                        <a href="https://repl.it/github/gifteddevsmd/VENOM-XMD" target="_blank" class="deploy-btn">
+                            <i class="fas fa-code"></i>
+                            <span>Run on Replit</span>
+                        </a>
+                    </div>
+
+                    <div class="glass-card deploy-card railway-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <img src="https://railway.app/favicon.ico" alt="Railway" width="40" height="40">
+                            </div>
+                            <div class="deploy-info">
+                                <h4>Railway</h4>
+                                <p>Modern deployment platform</p>
+                            </div>
+                        </div>
+                        <a href="https://railway.app/template/VENOM-XMD" class="deploy-btn">
+                            <i class="fas fa-rocket"></i>
+                            <span>Deploy on Railway</span>
+                        </a>
+                    </div>
+
+                    <div class="glass-card deploy-card platform-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <i class="fas fa-cloud" style="font-size: 24px; color: #6366f1;"></i>
+                            </div>
+                            <div class="deploy-info">
+                                <h4>DaveX Platform</h4>
+                                <p>Managed bot hosting</p>
+                            </div>
+                        </div>
+                        <a href="https://platform.cypherx.space/login" target="_blank" class="deploy-btn">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Access Platform</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="deploy-group">
+                <h3 class="deploy-group-title">DAVE-MD Deployment</h3>
+                <div class="deploy-grid">
+                    <div class="glass-card deploy-card heroku-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <img src="https://www.herokucdn.com/favicon.ico" alt="Heroku" width="40" height="40">
+                            </div>
+                            <div class="deploy-info">
+                                <h4>Heroku</h4>
+                                <p>Cloud platform deployment</p>
+                            </div>
+                        </div>
+                        <a href="https://dashboard.heroku.com/new?template=https://github.com/gifteddevsmd/DAVE-MD2" class="deploy-btn">
+                            <i class="fas fa-rocket"></i>
+                            <span>Deploy Now</span>
+                        </a>
+                    </div>
+
+                    <div class="glass-card deploy-card replit-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <img src="https://repl.it/favicon.ico" alt="Replit" width="40" height="40">
+                            </div>
+                            <div class="deploy-info">
+                                <h4>Replit</h4>
+                                <p>Online IDE deployment</p>
+                            </div>
+                        </div>
+                        <a href="https://repl.it/github/gifteddevsmd/DAVE-MD2" target="_blank" class="deploy-btn">
+                            <i class="fas fa-code"></i>
+                            <span>Run on Replit</span>
+                        </a>
+                    </div>
+
+                    <div class="glass-card deploy-card railway-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <img src="https://railway.app/favicon.ico" alt="Railway" width="40" height="40">
+                            </div>
+                            <div class="deploy-info">
+                                <h4>Railway</h4>
+                                <p>Modern deployment platform</p>
+                            </div>
+                        </div>
+                        <a href="https://railway.app/template/DAVE-MD2" class="deploy-btn">
+                            <i class="fas fa-rocket"></i>
+                            <span>Deploy on Railway</span>
+                        </a>
+                    </div>
+
+                    <div class="glass-card deploy-card platform-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <i class="fas fa-cloud" style="font-size: 24px; color: #6366f1;"></i>
+                            </div>
+                            <div class="deploy-info">
+                                <h4>DaveX Platform</h4>
+                                <p>Managed bot hosting</p>
+                            </div>
+                        </div>
+                        <a href="https://platform.cypherx.space/login" target="_blank" class="deploy-btn">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Access Platform</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="deploy-group">
+                <h3 class="deploy-group-title">Dave-Ai Deployment</h3>
+                <div class="deploy-grid">
+                    <div class="glass-card deploy-card heroku-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <img src="https://www.herokucdn.com/favicon.ico" alt="Heroku" width="40" height="40">
+                            </div>
+                            <div class="deploy-info">
+                                <h4>Heroku</h4>
+                                <p>Cloud platform deployment</p>
+                            </div>
+                        </div>
+                        <a href="https://dashboard.heroku.com/new?template=https://github.com/gifteddevsmd/Dave-Ai" class="deploy-btn">
+                            <i class="fas fa-rocket"></i>
+                            <span>Deploy Now</span>
+                        </a>
+                    </div>
+
+                    <div class="glass-card deploy-card replit-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <img src="https://repl.it/favicon.ico" alt="Replit" width="40" height="40">
+                            </div>
+                            <div class="deploy-info">
+                                <h4>Replit</h4>
+                                <p>Online IDE deployment</p>
+                            </div>
+                        </div>
+                        <a href="https://repl.it/github/gifteddevsmd/Dave-Ai" target="_blank" class="deploy-btn">
+                            <i class="fas fa-code"></i>
+                            <span>Run on Replit</span>
+                        </a>
+                    </div>
+
+                    <div class="glass-card deploy-card railway-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <img src="https://railway.app/favicon.ico" alt="Railway" width="40" height="40">
+                            </div>
+                            <div class="deploy-info">
+                                <h4>Railway</h4>
+                                <p>Modern deployment platform</p>
+                            </div>
+                        </div>
+                        <a href="https://railway.app/template/Dave-Ai" class="deploy-btn">
+                            <i class="fas fa-rocket"></i>
+                            <span>Deploy on Railway</span>
+                        </a>
+                    </div>
+
+                    <div class="glass-card deploy-card platform-card">
+                        <div class="deploy-header">
+                            <div class="deploy-logo">
+                                <i class="fas fa-cloud" style="font-size: 24px; color: #6366f1;"></i>
+                            </div>
+                            <div class="deploy-info">
+                                <h4>DaveX Platform</h4>
+                                <p>Managed bot hosting</p>
+                            </div>
+                        </div>
+                        <a href="https://platform.cypherx.space/login" target="_blank" class="deploy-btn">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Access Platform</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="install-section" id="install">
+            <div class="section-header">
+                <h2 class="section-title">Installation Guide</h2>
+                <p class="section-subtitle">Choose your preferred installation method</p>
+            </div>
+
+            <div class="glass-card install-container">
+                <div class="install-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="windows">
+                            <i class="fab fa-windows"></i>
+                            <span>Windows PowerShell</span>
+                        </button>
+                        <button class="tab-btn" data-tab="vps">
+                            <i class="fas fa-server"></i>
+                            <span>VPS Setup</span>
+                        </button>
+                        <button class="tab-btn" data-tab="termux">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Termux (Android)</span>
+                        </button>
+                        <button class="tab-btn" data-tab="pm2">
+                            <i class="fas fa-cogs"></i>
+                            <span>PM2 Manager</span>
+                        </button>
+                    </div>
+
+                    <div class="tab-content active" id="windows-tab">
+                        <div class="tab-header">
+                            <h3><i class="fab fa-windows"></i> Windows PowerShell Installation</h3>
+                            <p>Install VENOM-XMD, DAVE-MD, or Dave-Ai on Windows using PowerShell</p>
+                        </div>
+
+                        <div class="prerequisites">
+                            <h4><i class="fas fa-check-circle"></i> Prerequisites</h4>
+                            <ul>
+                                <li><i class="fab fa-windows"></i> Windows 10/11</li>
+                                <li><i class="fas fa-terminal"></i> PowerShell (Admin)</li>
+                                <li><i class="fas fa-wifi"></i> Internet connection</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-section">
+                            <div class="code-block">
+                                <div class="code-header">
+                                    <span><i class="fas fa-terminal"></i> PowerShell Commands</span>
+                                    <button class="copy-btn" data-copy="windows-commands">
+                                        <i class="far fa-copy"></i> Copy All
+                                    </button>
+                                </div>
+                                <pre><code id="windows-commands"># Update system
+winget upgrade --all
+
+# Install required software
+winget install Git.Git
+winget install Gyan.FFmpeg
+winget install ImageMagick.ImageMagick
+winget install OpenJS.NodeJS.LTS
+
+# IMPORTANT: Restart PowerShell before proceeding
+# Press Ctrl+C to stop, then reopen PowerShell as Administrator
+
+# Clone repository (Replace with your preferred bot)
+git clone https://github.com/gifteddevsmd/VENOM-XMD.git
+cd VENOM-XMD
+
+# Install dependencies
+npm install
+
+# Start bot
+npm start</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="install-notes">
+                            <div class="note-card">
+                                <i class="fas fa-info-circle"></i>
+                                <div>
+                                    <h5>For Different Bots</h5>
+                                    <p>Replace <code>VENOM-XMD</code> with <code>DAVE-MD2</code> or <code>Dave-Ai</code> in the git clone command</p>
+                                </div>
+                            </div>
+                            <div class="note-card warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <div>
+                                    <h5>Important</h5>
+                                    <p>You must restart PowerShell after installing Node.js before proceeding with the git clone step</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="vps-tab">
+                        <div class="tab-header">
+                            <h3><i class="fas fa-server"></i> VPS Installation</h3>
+                            <p>Deploy on Ubuntu/Debian VPS servers</p>
+                        </div>
+
+                        <div class="prerequisites">
+                            <h4><i class="fas fa-check-circle"></i> Prerequisites</h4>
+                            <ul>
+                                <li><i class="fab fa-ubuntu"></i> Ubuntu/Debian VPS</li>
+                                <li><i class="fas fa-terminal"></i> SSH access</li>
+                                <li><i class="fas fa-memory"></i> Minimum 1GB RAM</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-section">
+                            <div class="code-block">
+                                <div class="code-header">
+                                    <span><i class="fas fa-terminal"></i> VPS Installation</span>
+                                    <button class="copy-btn" data-copy="vps-commands">
+                                        <i class="far fa-copy"></i> Copy All
+                                    </button>
+                                </div>
+                                <pre><code id="vps-commands">sudo apt update && sudo apt upgrade -y
+sudo apt install -y git imagemagick ffmpeg libwebp-dev
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+source ~/.bashrc
+nvm install 20
+nvm use 20
+git clone https://github.com/gifteddevsmd/VENOM-XMD.git
+cd VENOM-XMD
+npm install --build-from-source
+npm start</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="termux-tab">
+                        <div class="tab-header">
+                            <h3><i class="fas fa-mobile-alt"></i> Termux Installation</h3>
+                            <p>Run on Android devices using Termux</p>
+                        </div>
+
+                        <div class="prerequisites">
+                            <h4><i class="fas fa-check-circle"></i> Prerequisites</h4>
+                            <ul>
+                                <li><i class="fas fa-mobile-alt"></i> Termux (from F-Droid)</li>
+                                <li><i class="fas fa-sd-card"></i> Storage permission</li>
+                                <li><i class="fas fa-battery-full"></i> Stable power source</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-section">
+                            <div class="code-block">
+                                <div class="code-header">
+                                    <span><i class="fas fa-terminal"></i> Termux Commands</span>
+                                    <button class="copy-btn" data-copy="termux-commands">
+                                        <i class="far fa-copy"></i> Copy All
+                                    </button>
+                                </div>
+                                <pre><code id="termux-commands">pkg update -y && pkg upgrade -y
+pkg install -y git nodejs-lts python make clang libsqlite
+termux-setup-storage
+cd ~
+git clone https://github.com/gifteddevsmd/VENOM-XMD.git
+cd VENOM-XMD
+npm config set python python3
+npm install --build-from-source
+npm start</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="pm2-tab">
+                        <div class="tab-header">
+                            <h3><i class="fas fa-cogs"></i> PM2 Process Manager</h3>
+                            <p>Manage your bot with PM2 for production deployment</p>
+                        </div>
+
+                        <div class="prerequisites">
+                            <h4><i class="fas fa-check-circle"></i> Prerequisites</h4>
+                            <ul>
+                                <li><i class="fas fa-server"></i> Already installed bot</li>
+                                <li><i class="fas fa-plug"></i> Node.js environment</li>
+                                <li><i class="fas fa-shield-alt"></i> Production server</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-section">
+                            <div class="code-block">
+                                <div class="code-header">
+                                    <span><i class="fas fa-terminal"></i> PM2 Setup</span>
+                                    <button class="copy-btn" data-copy="pm2-commands">
+                                        <i class="far fa-copy"></i> Copy All
+                                    </button>
+                                </div>
+                                <pre><code id="pm2-commands">npm install -g pm2
+pm2 start index.js --name VENOM-XMD
+pm2 save
+pm2 startup
+pm2 logs VENOM-XMD</code></pre>
+                            </div>
+
+                            <div class="pm2-commands-grid">
+                                <div class="command-card">
+                                    <h5><i class="fas fa-stop"></i> Stop Bot</h5>
+                                    <div class="command-input">
+                                        <code>pm2 stop VENOM-XMD</code>
+                                        <button class="copy-btn small" data-copy-text="pm2 stop VENOM-XMD">
+                                            <i class="far fa-copy"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="command-card">
+                                    <h5><i class="fas fa-redo"></i> Restart Bot</h5>
+                                    <div class="command-input">
+                                        <code>pm2 restart VENOM-XMD</code>
+                                        <button class="copy-btn small" data-copy-text="pm2 restart VENOM-XMD">
+                                            <i class="far fa-copy"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="command-card">
+                                    <h5><i class="fas fa-trash"></i> Delete Process</h5>
+                                    <div class="command-input">
+                                        <code>pm2 delete VENOM-XMD</code>
+                                        <button class="copy-btn small" data-copy-text="pm2 delete VENOM-XMD">
+                                            <i class="far fa-copy"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="command-card">
+                                    <h5><i class="fas fa-list"></i> List Processes</h5>
+                                    <div class="command-input">
+                                        <code>pm2 list</code>
+                                        <button class="copy-btn small" data-copy-text="pm2 list">
+                                            <i class="far fa-copy"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="command-card">
+                                    <h5><i class="fas fa-chart-line"></i> Monitor</h5>
+                                    <div class="command-input">
+                                        <code>pm2 monit</code>
+                                        <button class="copy-btn small" data-copy-text="pm2 monit">
+                                            <i class="far fa-copy"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="command-card">
+                                    <h5><i class="fas fa-file-alt"></i> View Logs</h5>
+                                    <div class="command-input">
+                                        <code>pm2 logs VENOM-XMD</code>
+                                        <button class="copy-btn small" data-copy-text="pm2 logs VENOM-XMD">
+                                            <i class="far fa-copy"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know about DaveX WhatsApp Bots</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="glass-card faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3>Are DaveX WhatsApp Bots free to use?</h3>
+                    </div>
+                    <p>Yes, all DaveX bots are free to use. VENOM-XMD, DAVE-MD, and Dave-Ai are open-source and available for everyone.</p>
+                </div>
+
+                <div class="glass-card faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3>Do DaveX bots violate WhatsApp's terms?</h3>
+                    </div>
+                    <p>While we've designed our bots to minimize policy violations, any automation of WhatsApp may conflict with their terms. We recommend using a secondary account and being mindful of usage patterns.</p>
+                </div>
+
+                <div class="glass-card faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3>What is the difference between VENOM-XMD and DAVE-MD?</h3>
+                    </div>
+                    <p>VENOM-XMD is our flagship single-session bot with advanced features, while DAVE-MD is the multi-session version allowing you to connect multiple WhatsApp accounts on the same bot.</p>
+                </div>
+
+                <div class="glass-card faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3>Where can I deploy DaveX bots?</h3>
+                    </div>
+                    <p>You can deploy our bots on Heroku, Replit, Railway, VPS, or use our managed DaveX Platform for easy hosting.</p>
+                </div>
+
+                <div class="glass-card faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3>How do I get support?</h3>
+                    </div>
+                    <p>Contact us directly via email at <a href="mailto:discordbotz526@gmail.com" class="faq-link">discordbotz526@gmail.com</a> or WhatsApp at <a href="https://wa.me/254104260236" class="faq-link">+254104260236</a>.</p>
+                </div>
+
+                <div class="glass-card faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3>How do I update DaveX bots?</h3>
+                    </div>
+                    <p>Our bots automatically update themselves to the latest version whenever they detect a new update. You can also facilitate the process by restarting your deployment.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="disclaimer-section">
+            <div class="glass-card disclaimer-card">
+                <div class="disclaimer-header">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Important Notice</h3>
+                </div>
+                <div class="disclaimer-content">
+                    <p>
+                        DaveX WhatsApp Bots are offered <strong>strictly for personal and educational use only</strong>. The developers do not promote misuse, automation abuse, or violation of any platform's terms of service.
+                        <br><br>
+                        <strong>Use at your own risk.</strong> We are <u>not</u> responsible for any actions taken against your account due to how you choose to use this tool.
+                        <br><br>
+                        Please use responsibly; if you're unsure, it's better not to use it.
+                        <br><br>
+                        <strong>By continuing to use DaveX bots, you agree that you understand and accept these terms fully, including any consequences that may arise from misuse.</strong>
+                    </p>
+                </div>
+                <button class="agree-btn" id="disclaimer-agree">
+                    <i class="fas fa-check"></i> I Understand & Agree
+                </button>
+            </div>
+        </section>
+
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">DX</div>
+                        <div class="logo-text">
+                            <h4>DAVE-X</h4>
+                            <p>WhatsApp Bot Platform</p>
+                        </div>
+                    </div>
+                    <p>Empowering users with advanced WhatsApp bot solutions. Built with passion by developers, for developers.</p>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:discordbotz526@gmail.com">discordbotz526@gmail.com</a></p>
+                        <p><i class="fas fa-phone"></i> <a href="https://wa.me/254104260236">+254104260236</a></p>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Resources</h4>
+                        <a href="https://github.com/gifteddevsmd/VENOM-XMD" target="_blank">
+                            <i class="fab fa-github"></i> VENOM-XMD
+                        </a>
+                        <a href="https://github.com/gifteddevsmd/DAVE-MD2" target="_blank">
+                            <i class="fab fa-github"></i> DAVE-MD
+                        </a>
+                        <a href="https://github.com/gifteddevsmd/Dave-Ai" target="_blank">
+                            <i class="fab fa-github"></i> Dave-Ai
+                        </a>
+                    </div>
+
+                    <div class="link-group">
+                        <h4>Deployment</h4>
+                        <a href="deploy.html">
+                            <i class="fas fa-rocket"></i> Quick Deploy
+                        </a>
+                        <a href="#install">
+                            <i class="fas fa-book"></i> Installation Guide
+                        </a>
+                        <a href="https://platform.cypherx.space/login" target="_blank">
+                            <i class="fas fa-cloud"></i> DaveX Platform
+                        </a>
+                    </div>
+
+                    <div class="link-group">
+                        <h4>Support</h4>
+                        <a href="mailto:discordbotz526@gmail.com">
+                            <i class="fas fa-envelope"></i> Email Support
+                        </a>
+                        <a href="https://wa.me/254104260236">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                        <a href="#disclaimer">
+                            <i class="fas fa-exclamation-triangle"></i> Disclaimer
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="https://github.com/gifteddevsmd" class="social-icon" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://wa.me/254104260236" class="social-icon" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="mailto:discordbotz526@gmail.com" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+
+                <div class="copyright">
+                    <p>&copy; 2025 DaveX WhatsApp Bots. All rights reserved.</p>
+                    <p>Made with <i class="fas fa-heart"></i> by <strong>Dave</strong></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
